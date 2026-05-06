@@ -26,6 +26,44 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
+    // Service Cards Navigation
+    const serviceLinks = document.querySelectorAll('.service-link');
+    serviceLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+            const href = this.getAttribute('href');
+            
+            // إذا كان البريد، اسمح به بشكل طبيعي
+            if (href.startsWith('mailto:')) {
+                return;
+            }
+            
+            // منع السلوك الافتراضي وتطبيق تأثير سلس
+            e.preventDefault();
+            
+            // التنقل إلى القسم المطلوب
+            const targetId = href.substring(1);
+            const targetElement = document.getElementById(targetId);
+            
+            if (targetElement) {
+                // تطبيق تأثير سلس
+                targetElement.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+                
+                // تحديث حالة الملاح
+                navLinks.forEach(l => l.classList.remove('active'));
+                const activeLink = document.querySelector(`.nav-menu a[href="#${targetId}"]`);
+                if (activeLink) {
+                    activeLink.classList.add('active');
+                }
+                
+                // إضافة تأثير بصري للقسم المقصود
+                addHighlight(targetElement);
+            }
+        });
+    });
+
     // Add scroll effect to navbar
     window.addEventListener('scroll', function() {
         const navbar = document.querySelector('.navbar');
@@ -59,6 +97,22 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 });
+
+// Function to add highlight effect to target section
+function addHighlight(element) {
+    // إزالة أي تأثير سابق
+    document.querySelectorAll('.section-highlight').forEach(el => {
+        el.classList.remove('section-highlight');
+    });
+    
+    // إضافة تأثير الإضاءة
+    element.classList.add('section-highlight');
+    
+    // إزالة التأثير بعد 2 ثانية
+    setTimeout(() => {
+        element.classList.remove('section-highlight');
+    }, 2000);
+}
 
 // Slider Functions
 function nextSlide() {

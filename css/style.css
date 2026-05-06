@@ -331,6 +331,13 @@ body {
     transition: all 0.4s;
     cursor: pointer;
     border-top: 5px solid var(--secondary-color);
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.service-link {
+    text-decoration: none;
 }
 
 .service-card:hover {
@@ -339,10 +346,20 @@ body {
     border-top-color: var(--teal-color);
 }
 
+.service-card:hover i {
+    color: var(--teal-color);
+    transform: scale(1.1);
+}
+
+.service-card:hover h3 {
+    color: var(--secondary-color);
+}
+
 .service-card i {
     font-size: 50px;
     color: var(--secondary-color);
     margin-bottom: 15px;
+    transition: all 0.3s ease;
 }
 
 .service-card h3 {
@@ -350,12 +367,33 @@ body {
     margin-bottom: 10px;
     font-size: 16px;
     font-weight: 600;
+    transition: color 0.3s ease;
 }
 
 .service-card p {
     color: var(--text-light);
     font-size: 13px;
     line-height: 1.6;
+}
+
+/* Section Highlight Effect */
+.section-highlight {
+    animation: sectionPulse 0.6s ease-out;
+}
+
+@keyframes sectionPulse {
+    0% {
+        background-color: rgba(0, 166, 81, 0.1);
+        box-shadow: inset 0 0 0 0 rgba(0, 166, 81, 0.2);
+    }
+    50% {
+        background-color: rgba(0, 166, 81, 0.05);
+        box-shadow: inset 0 0 20px 0 rgba(0, 166, 81, 0.15);
+    }
+    100% {
+        background-color: transparent;
+        box-shadow: inset 0 0 0 0 rgba(0, 166, 81, 0);
+    }
 }
 
 /* About Section */
