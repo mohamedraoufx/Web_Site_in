@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المعهد الوطني المتخصص في التكوين المهني</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Info Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-bar-left">
+                    <a href="mailto:info@institut.dz"><i class="fas fa-envelope"></i> اتصل بنا</a>
+                    <a href="tel:+21305501234"><i class="fas fa-phone"></i> **** ** ** **</a>
+                    <span><i class="fas fa-map-marker-alt"></i> بن داود، غليزان</span>
+                </div>
+                <div class="top-bar-right">
+                    <span>مرحباً بك في المعهد الوطني المتخصص في التكوين المهني</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="logo">
+                    <img src="logo.jpg" alt="شعار المعهد" class="logo-img">
+                    <div class="logo-text">
+                        <span class="institute-name">المعهد الوطني بن داود غليزان</span>
+                        <span class="institute-subtitle">في التكوين المهني</span>
+                    </div>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="active">الرئيسية</a></li>
+                    <li><a href="#about">عن المعهد</a></li>
+                    <li><a href="#programs">عن التكوين</a></li>
+                    <li><a href="#news">الأخبار</a></li>
+                    <li><a href="#gallery">المعرض</a></li>
+                    <li><a href="#contact">التواصل</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Official Header Banner -->
+    <section class="official-banner">
+        <div class="banner-container">
+            <img src="images/header-banner.jpg" alt="الصفحة الرسمية للمعهد الوطني المتخصص في التكوين المهني" class="banner-image">
+        </div>
+    </section>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider" id="home">
+        <div class="slider-container">
+            <div class="slider-wrapper">
+                <div class="slide slide-active">
+                    <img src="images/slider1.jpg" alt="الشريحة 1" class="slide-image">
+                    <div class="slide-content">
+                        <h1>المعهد الوطني المتخصص</h1>
+                        <p>في التكوين المهني</p>
+                        <p class="slide-description">عامر عامر الجيلالي - بن داود<br>تكوين مهني متميز لبناء المستقبل</p>
+                        <button class="btn btn-primary">اكتشف المزيد</button>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="images/slider2.jpg" alt="الشريحة 2" class="slide-image">
+                    <div class="slide-content">
+                        <h1>برامج تدريبية</h1>
+                        <p>متخصصة وعملية</p>
+                        <p class="slide-description">برامج عالية الجودة لتأهيل الشباب<br>للعمل في سوق العمل المتطور</p>
+                        <button class="btn btn-primary">عن التكوين</button>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="images/slider3.jpg" alt="الشريحة 3" class="slide-image">
+                    <div class="slide-content">
+                        <h1>مرافق متطورة</h1>
+                        <p>ومعدات حديثة</p>
+                        <p class="slide-description">مجهزة بأحدث التقنيات والمعدات<br>لضمان تدريب فعال وعملي</p>
+                        <button class="btn btn-primary">اكتشف المزيد</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slider Navigation -->
+            <button class="slider-nav prev" onclick="prevSlide()">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <button class="slider-nav next" onclick="nextSlide()">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+
+            <!-- Slider Dots -->
+            <div class="slider-dots">
+                <span class="dot active" onclick="goToSlide(0)"></span>
+                <span class="dot" onclick="goToSlide(1)"></span>
+                <span class="dot" onclick="goToSlide(2)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Services -->
+    <section class="quick-services">
+        <div class="container">
+            <h2 class="section-title">خدمات سريعة</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>اتصل بنا</h3>
+                    <p>تواصل معنا للاستفسار</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>البرامج</h3>
+                    <p>برامج التكوين المهني</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-users"></i>
+                    <h3>عن المعهد</h3>
+                    <p>تعرف على المعهد</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-newspaper"></i>
+                    <h3>الأخبار</h3>
+                    <p>آخر أخبار المعهد</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-images"></i>
+                    <h3>المعرض</h3>
+                    <p>صور وفيديوهات</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>البريد</h3>
+                    <p>أرسل لنا رسالة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-left">
+                    <h2 class="section-title">عن المعهد</h2>
+                    <div class="announcements">
+                        <div class="announcement-item">
+                            <h4>المعهد الوطني المتخصص في التكوين المهني</h4>
+                            <p>عامر عامر الجيلالي - بن داود</p>
+                            <p>مؤسسة تعليمية رائدة متخصصة في تقديم برامج تكوينية عالية الجودة في مختلف المجالات المهنية.</p>
+                        </div>
+                        <div class="announcement-item">
+                            <h4>رسالتنا</h4>
+                            <p>تأهيل الشباب الجزائري بمهارات عملية وعلمية متقدمة لبناء مستقبل مهني ناجح في سوق العمل المتطور.</p>
+                        </div>
+                        <div class="announcement-item">
+                            <h4>رؤيتنا</h4>
+                            <p>أن نكون المعهد الرائد في التكوين المهني على المستوى الوطني والإقليمي في مختلف التخصصات.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-right">
+                    <div class="about-image">
+                        <img src="images/institute-building.jpg" alt="المعهد" class="building-img">
+                        <div class="about-stats">
+                            <div class="stat">
+                                <div class="stat-number">50+</div>
+                                <div class="stat-label">موظف</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">1200+</div>
+                                <div class="stat-label">متدرب</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">25+</div>
+                                <div class="stat-label">تخصص</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">15+</div>
+                                <div class="stat-label">سنة خبرة</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="programs-section" id="programs">
+        <div class="container">
+            <h2 class="section-title">برامج التكوين</h2>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <i class="fas fa-tools"></i>
+                    <h3>الصيانة الصناعية</h3>
+                    <p>تدريب شامل في صيانة الآلات والمعدات الصناعية</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-laptop"></i>
+                    <h3>تكنولوجيا المعلومات</h3>
+                    <p>برامج متقدمة في الحاسوب والشبكات والبرمجة</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-hammer"></i>
+                    <h3>البناء والعمارة</h3>
+                    <p>تكوين في أساليب البناء والتشييد الحديثة</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>الفندقة والسياحة</h3>
+                    <p>تدريب في إدارة الخدمات الفندقية والسياحية</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-car"></i>
+                    <h3>ميكانيكا السيارات</h3>
+                    <p>برامج تدريب متخصصة في صيانة وإصلاح السيارات</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-flash"></i>
+                    <h3>الكهرباء الصناعية</h3>
+                    <p>تدريب على التركيبات الكهربائية الصناعية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News & Gallery Section -->
+    <section class="news-gallery-section" id="news">
+        <div class="container">
+            <div class="news-gallery-wrapper">
+                <div class="news-column">
+                    <h2 class="section-title">أخبار المعهد</h2>
+                    <div class="news-list">
+                        <article class="news-item">
+                            <img src="images.png" alt="خبر">
+                            <div>
+                                <span class="news-date">2026-05-05</span>
+                                <h4>افتتاح تخصص جديد في الطاقات المتجددة</h4>
+                                <p>يعلن المعهد عن افتتاح قسم متخصص في الطاقات المتجددة</p>
+                            </div>
+                        </article>
+                        <article class="news-item">
+                            <img src="images.png" alt="خبر">
+                            <div>
+                                <span class="news-date">2026-05-01</span>
+                                <h4>موافقة التسجيل للسنة الدراسية الجديدة</h4>
+                                <p>فتح باب التسجيل للراغبين في الالتحاق بالمعهد</p>
+                            </div>
+                        </article>
+                        <article class="news-item">
+                            <img src="images.png" alt="خبر">
+                            <div>
+                                <span class="news-date">2026-04-28</span>
+                                <h4>ورشة عمل حول ريادة الأعمال</h4>
+                                <p>سيتم عقد ورشة عمل متخصصة في مجال ريادة الأعمال</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="gallery-column">
+                    <h2 class="section-title" id="gallery">المعرض</h2>
+                    <div class="gallery-grid-mini">
+                        <img src="mwall.jpg" alt="صورة 1" class="gallery-item-mini">
+                        <img src="mwall.jpg" alt="صورة 2" class="gallery-item-mini">
+                        
+                        <img src="mwall.jpg" alt="صورة 3" class="gallery-item-mini">
+                        <img src="mwall.jpg" alt="صورة 4" class="gallery-item-mini">
+                        <img src="mwall.jpg" alt="صورة 5" class="gallery-item-mini">
+                        <img src="mwall.jpg" alt="صورة 6" class="gallery-item-mini">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">تواصل معنا</h2>
+            <div class="contact-wrapper">
+                <div class="contact-left">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>العنوان</h3>
+                                <p>حي بنعمة مصطفى طريق المحطة البرية<br>بن داود غليزان</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>الهاتف</h3>
+                                <p>+*** *** ** ** **</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>البريد الإلكتروني</h3>
+                                <p>insfpbendaoud@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-right">
+                    <div class="map-container">
+                        <div class="map-header">خريطة موقع المعهد</div>
+                        <a href="https://www.google.com/maps/dir//%D9%85%D8%B9%D9%87%D8%AF+%D8%A8%D9%86+%D8%AF%D8%A7%D9%88%D8%AF+(%D8%B9%D8%A7%D9%85%D8%B1+%D8%A8%D9%86+%D8%B9%D8%A7%D9%85%D8%B1+),+PG9G%2B4FP,+Relizane%E2%80%AD/@35.7177806,0.5235348,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x12819d78de75e071:0x76efe44e6976f1b1!2m2!1d0.5261082!2d35.717783?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="map-link">
+                            <img src="images/map-bendaoud.jpg" alt="خريطة المعهد" style="width: 100%; border-radius: 8px;">
+                        </a>
+                        <a href="https://www.google.com/maps/dir//%D9%85%D8%B9%D9%87%D8%AF+%D8%A8%D9%86+%D8%AF%D8%A7%D9%88%D8%AF+(%D8%B9%D8%A7%D9%85%D8%B1+%D8%A8%D9%86+%D8%B9%D8%A7%D9%85%D8%B1+),+PG9G%2B4FP,+Relizane%E2%80%AD/@35.7177806,0.5235348,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x12819d78de75e071:0x76efe44e6976f1b1!2m2!1d0.5261082!2d35.717783?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn btn-primary" style="margin-top: 15px; display: inline-block; width: 100%; text-align: center;">فتح الخريطة <i class="fas fa-external-link-alt" style="margin-right: 8px;"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-wrapper">
+                <div class="footer-left">
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">شروط الاستخدام</a>
+                        <a href="#" class="footer-link">سياسة الخصوصية</a>
+                    </div>
+                </div>
+                <div class="footer-center">
+                    <p class="copyright">جميع الحقوق محفوظة &copy; 2026 المعهد الوطني المتخصص في التكوين المهني</p>
+                </div>
+                <div class="footer-right">
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/p/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D8%AE%D8%B5%D8%B5-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D9%83%D9%88%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A-%D8%A8%D9%86-%D8%AF%D8%A7%D9%88%D8%AF--100069371599075/" target="_blank" class="social-icon"><i class="fab fa-facebook"></i></a>
+                        <a href="#" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" target="_blank" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        <a href="#" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

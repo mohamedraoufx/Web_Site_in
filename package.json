@@ -1,0 +1,28 @@
+{
+  "name": "institut-formation-professionnelle",
+  "version": "1.0.0",
+  "description": "المعهد الوطني المتخصص في التكوين المهني - الموقع الإلكتروني",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server",
+    "dev": "http-server -c-1",
+    "build": "echo 'Build completed'",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "تكوين",
+    "مهني",
+    "التعليم",
+    "الجزائر",
+    "معهد"
+  ],
+  "author": "المعهد الوطني المتخصص في التكوين المهني",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/institut-formation.git"
+  }
+}
